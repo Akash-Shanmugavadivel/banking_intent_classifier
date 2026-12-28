@@ -1,0 +1,133 @@
+text,label,agent
+Support needed: top up was rejected before funds were added today.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added right now.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added and I cannot proceed.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added after following the app instructions.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added and I need help.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added during this transaction.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added on my account.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added and I want an explanation.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added before I can continue.,top_up_failed,Top Up Agent
+Support needed: top up was rejected before funds were added this morning.,top_up_failed,Top Up Agent
+Can you resolve this? top up was rejected before funds were added today.,top_up_failed,Top Up Agent
+Can you resolve this? top up was rejected before funds were added right now.,top_up_failed,Top Up Agent
+Support needed: top up first appeared successful and was then reversed today.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed right now.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed and I cannot proceed.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed after following the app instructions.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed and I need help.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed during this transaction.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed on my account.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed and I want an explanation.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed before I can continue.,top_up_reverted,Top Up Agent
+Support needed: top up first appeared successful and was then reversed this morning.,top_up_reverted,Top Up Agent
+Can you resolve this? top up first appeared successful and was then reversed today.,top_up_reverted,Top Up Agent
+Can you resolve this? top up first appeared successful and was then reversed right now.,top_up_reverted,Top Up Agent
+Support needed: transfer status is still pending or processing today.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing right now.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing and I cannot proceed.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing after following the app instructions.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing and I need help.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing during this transaction.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing on my account.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing and I want an explanation.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing before I can continue.,pending_transfer,Transaction Agent
+Support needed: transfer status is still pending or processing this morning.,pending_transfer,Transaction Agent
+Can you resolve this? transfer status is still pending or processing today.,pending_transfer,Transaction Agent
+Can you resolve this? transfer status is still pending or processing right now.,pending_transfer,Transaction Agent
+Support needed: completed transfer has not reached the recipient today.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient right now.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient and I cannot proceed.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient after following the app instructions.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient and I need help.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient during this transaction.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient on my account.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient and I want an explanation.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient before I can continue.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: completed transfer has not reached the recipient this morning.,transfer_not_received_by_recipient,Transaction Agent
+Can you resolve this? completed transfer has not reached the recipient today.,transfer_not_received_by_recipient,Transaction Agent
+Can you resolve this? completed transfer has not reached the recipient right now.,transfer_not_received_by_recipient,Transaction Agent
+Support needed: card payment was declined before completion today.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion right now.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion and I cannot proceed.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion after following the app instructions.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion and I need help.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion during this transaction.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion on my account.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion and I want an explanation.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion before I can continue.,declined_card_payment,Card Agent
+Support needed: card payment was declined before completion this morning.,declined_card_payment,Card Agent
+Can you resolve this? card payment was declined before completion today.,declined_card_payment,Card Agent
+Can you resolve this? card payment was declined before completion right now.,declined_card_payment,Card Agent
+Support needed: card payment completed and was later reversed today.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed right now.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed and I cannot proceed.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed after following the app instructions.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed and I need help.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed during this transaction.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed on my account.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed and I want an explanation.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed before I can continue.,reverted_card_payment?,Card Agent
+Support needed: card payment completed and was later reversed this morning.,reverted_card_payment?,Card Agent
+Can you resolve this? card payment completed and was later reversed today.,reverted_card_payment?,Card Agent
+Can you resolve this? card payment completed and was later reversed right now.,reverted_card_payment?,Card Agent
+Support needed: replacement card delivery time today.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time right now.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time and I cannot proceed.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time after following the app instructions.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time and I need help.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time during this transaction.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time on my account.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time and I want an explanation.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time before I can continue.,replacement_card_duration,Card Agent
+Support needed: replacement card delivery time this morning.,replacement_card_duration,Card Agent
+Can you resolve this? replacement card delivery time today.,replacement_card_duration,Card Agent
+Can you resolve this? replacement card delivery time right now.,replacement_card_duration,Card Agent
+Support needed: first or newly ordered card has not arrived today.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived right now.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived and I cannot proceed.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived after following the app instructions.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived and I need help.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived during this transaction.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived on my account.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived and I want an explanation.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived before I can continue.,card_arrival,Card Agent
+Support needed: first or newly ordered card has not arrived this morning.,card_arrival,Card Agent
+Can you resolve this? first or newly ordered card has not arrived today.,card_arrival,Card Agent
+Can you resolve this? first or newly ordered card has not arrived right now.,card_arrival,Card Agent
+Support needed: reason identity verification is required today.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required right now.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required and I cannot proceed.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required after following the app instructions.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required and I need help.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required during this transaction.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required on my account.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required and I want an explanation.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required before I can continue.,why_verify_identity,Verification Agent
+Support needed: reason identity verification is required this morning.,why_verify_identity,Verification Agent
+Can you resolve this? reason identity verification is required today.,why_verify_identity,Verification Agent
+Can you resolve this? reason identity verification is required right now.,why_verify_identity,Verification Agent
+Support needed: steps or documents needed to verify identity today.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity right now.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity and I cannot proceed.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity after following the app instructions.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity and I need help.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity during this transaction.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity on my account.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity and I want an explanation.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity before I can continue.,verify_my_identity,Verification Agent
+Support needed: steps or documents needed to verify identity this morning.,verify_my_identity,Verification Agent
+Can you resolve this? steps or documents needed to verify identity today.,verify_my_identity,Verification Agent
+Can you resolve this? steps or documents needed to verify identity right now.,verify_my_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected today.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected right now.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected and I cannot proceed.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected after following the app instructions.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected and I need help.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected during this transaction.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected on my account.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected and I want an explanation.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected before I can continue.,unable_to_verify_identity,Verification Agent
+Support needed: identity verification cannot be completed or was rejected this morning.,unable_to_verify_identity,Verification Agent
+Can you resolve this? identity verification cannot be completed or was rejected today.,unable_to_verify_identity,Verification Agent
+Can you resolve this? identity verification cannot be completed or was rejected right now.,unable_to_verify_identity,Verification Agent

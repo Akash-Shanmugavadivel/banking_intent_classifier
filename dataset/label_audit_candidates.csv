@@ -1,0 +1,146 @@
+text,label,agent,audit_action
+"I'm not sure what to do about the PIN, because I don't have one yet.",get_physical_card,Card Agent,review_only_no_matching_intent
+Is my PIN sent separably?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I get my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+my pin hasn't arrived in the post! How do I cancel it or get a new one?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is the card PIN located?,get_physical_card,Card Agent,review_only_no_matching_intent
+"I have my card, when whill my PIN be available?",get_physical_card,Card Agent,review_only_no_matching_intent
+I dont have a pin,get_physical_card,Card Agent,review_only_no_matching_intent
+i have yet to get my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+The card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I do not see the card PIN anywhere?,get_physical_card,Card Agent,review_only_no_matching_intent
+My pin isn't here yet,get_physical_card,Card Agent,review_only_no_matching_intent
+Is my PIN recorded anywhere?,get_physical_card,Card Agent,review_only_no_matching_intent
+How will I know my pin number?,get_physical_card,Card Agent,review_only_no_matching_intent
+"I need my PIN, where is it?",get_physical_card,Card Agent,review_only_no_matching_intent
+I haven't received my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+I am not able to see the card PIN anywhere?,get_physical_card,Card Agent,review_only_no_matching_intent
+"I don't know my PIN, how can I find that out?",get_physical_card,Card Agent,review_only_no_matching_intent
+Where can the pin be located?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I find my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Why have I not received my PIN,get_physical_card,Card Agent,review_only_no_matching_intent
+When do I get my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I locate my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Tell me about the card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+"In the app, where do I find my card PIN?",get_physical_card,Card Agent,review_only_no_matching_intent
+do i have to wait for a physical card before i get my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+The card PIN is not visible anywhere?,get_physical_card,Card Agent,review_only_no_matching_intent
+I cannot see the card PIN anywhere?,get_physical_card,Card Agent,review_only_no_matching_intent
+How will I receive my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+My card arrived but I don't know how to get my PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+Where should I look for my PIN number at?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I locate my PIN at?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is the PIN for my card located?,get_physical_card,Card Agent,review_only_no_matching_intent
+I do not have my pin yet,get_physical_card,Card Agent,review_only_no_matching_intent
+Do I have a card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is my PIN located?,get_physical_card,Card Agent,review_only_no_matching_intent
+I can't find the PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+What can you tell me about the card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I find my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I find my PIN number?,get_physical_card,Card Agent,review_only_no_matching_intent
+I am yet to receive my pin.,get_physical_card,Card Agent,review_only_no_matching_intent
+i cannot find my card PIN,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I set up my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I cannot find my PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I request the PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I haven't received the PIN yet.,get_physical_card,Card Agent,review_only_no_matching_intent
+"I signed up, but don't have a PIN. Where can I find it?",get_physical_card,Card Agent,review_only_no_matching_intent
+How is the PIN delivered?,get_physical_card,Card Agent,review_only_no_matching_intent
+"Help, I don't know what the PIN is to my card?",get_physical_card,Card Agent,review_only_no_matching_intent
+I didn't get a PIN yet. What gives?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where's my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I set my physical card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+wheres my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+When will I have access to my pin number?,get_physical_card,Card Agent,review_only_no_matching_intent
+What's my pin number?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where do i find my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+When do I set up my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Can you tell me how to locate my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Do i have to wait to get the pin or can i set up a pin,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I locate my PIN now that I have my card?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Explain the card PIN to me.,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I find the PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Will the PIN come separately?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I find my PIN? I haven't gotten it yet.,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is my pin? I don't have it yet,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I know what my PIN is?,get_physical_card,Card Agent,review_only_no_matching_intent
+How long does it take for me to get my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+How long do I wait for my PIN,get_physical_card,Card Agent,review_only_no_matching_intent
+still need to get card pin,get_physical_card,Card Agent,review_only_no_matching_intent
+I have not received my pin yet,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I get my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I havn't received my PIN yet.,get_physical_card,Card Agent,review_only_no_matching_intent
+I haven't received my PIN yet. Do I need to get it from you?,get_physical_card,Card Agent,review_only_no_matching_intent
+In regards to the PIN of the card?,get_physical_card,Card Agent,review_only_no_matching_intent
+Does the PIN come under separate cover?,get_physical_card,Card Agent,review_only_no_matching_intent
+do i need to wait to get my card before getting a pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Will my pin number be sent with my card?,get_physical_card,Card Agent,review_only_no_matching_intent
+I can't find my PIN anywhere.,get_physical_card,Card Agent,review_only_no_matching_intent
+I have a question regarding the PIN of the card?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I get a PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I haven't been sent my new pin!,get_physical_card,Card Agent,review_only_no_matching_intent
+"So, the card PIN?",get_physical_card,Card Agent,review_only_no_matching_intent
+can i go into my app to find my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Is the PIN separately delivered?,get_physical_card,Card Agent,review_only_no_matching_intent
+I don't have a PIN at this point.,get_physical_card,Card Agent,review_only_no_matching_intent
+do i need to wait for my card before i get pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Where do I find my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I can't find the card PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is the PIN number found?,get_physical_card,Card Agent,review_only_no_matching_intent
+When do I get my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+How is my PIN sent?,get_physical_card,Card Agent,review_only_no_matching_intent
+Is the PIN sent in another message?,get_physical_card,Card Agent,review_only_no_matching_intent
+Do you deliver the PIN separately?,get_physical_card,Card Agent,review_only_no_matching_intent
+Is my PIN the same thing as my passcode?,get_physical_card,Card Agent,review_only_no_matching_intent
+"I'm looking in the App and can't find my PIN, where should I look?",get_physical_card,Card Agent,review_only_no_matching_intent
+I've been waiting ages and my PIN hasn't gotten here.,get_physical_card,Card Agent,review_only_no_matching_intent
+Show me where I can see the PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I find my new pin?,get_physical_card,Card Agent,review_only_no_matching_intent
+can i create my own pin right away,get_physical_card,Card Agent,review_only_no_matching_intent
+how to get card pin?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where do I find my PIN for my new card?,get_physical_card,Card Agent,review_only_no_matching_intent
+Can you deliver the PIN separately?,get_physical_card,Card Agent,review_only_no_matching_intent
+is my pin the same as my passcode,get_physical_card,Card Agent,review_only_no_matching_intent
+how do i get a pin for my card,get_physical_card,Card Agent,review_only_no_matching_intent
+What do I do with my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Is the PIN delivered separately?,get_physical_card,Card Agent,review_only_no_matching_intent
+I do not have my pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Are PIN separately?,get_physical_card,Card Agent,review_only_no_matching_intent
+I cannot seem to find my PIN. Where is it?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I set-up my PIN for the new card?,get_physical_card,Card Agent,review_only_no_matching_intent
+How do I find my card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+is my card PIN saved in the app,get_physical_card,Card Agent,review_only_no_matching_intent
+I don't know where to look to find my PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+where in the app can i find out about my new pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Where in the app can I find my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I just got my new card but am not sure how to check its PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+do i need a pin,get_physical_card,Card Agent,review_only_no_matching_intent
+"If I need a PIN for my card, where is it located?",get_physical_card,Card Agent,review_only_no_matching_intent
+what is my card PIN,get_physical_card,Card Agent,review_only_no_matching_intent
+And what about the Card's PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+About this card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I received my card but not my PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+Why can't I see my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+what is the process for setting up a pin,get_physical_card,Card Agent,review_only_no_matching_intent
+Does my PIN come with my card?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I find the card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Why isn't my PIN available yet?,get_physical_card,Card Agent,review_only_no_matching_intent
+Is my PIN located on my account somewhere?,get_physical_card,Card Agent,review_only_no_matching_intent
+"Please help in finding my card PIN, thank you!",get_physical_card,Card Agent,review_only_no_matching_intent
+Where is my PIN number located?,get_physical_card,Card Agent,review_only_no_matching_intent
+I still don't have my pin.,get_physical_card,Card Agent,review_only_no_matching_intent
+So what about the card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+I cannot locate the card PIN.,get_physical_card,Card Agent,review_only_no_matching_intent
+I need my PIN,get_physical_card,Card Agent,review_only_no_matching_intent
+Where can I find my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+When do I receive my PIN,get_physical_card,Card Agent,review_only_no_matching_intent
+Help me find my card pin!,get_physical_card,Card Agent,review_only_no_matching_intent
+Is PIN delivered separately?,get_physical_card,Card Agent,review_only_no_matching_intent
+I can not find my card pin.,get_physical_card,Card Agent,review_only_no_matching_intent
+What do I need to do for a PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Why can't I find my PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+Where is the card PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+What is my card's PIN?,get_physical_card,Card Agent,review_only_no_matching_intent
+where can user find pin?,get_physical_card,Card Agent,review_only_no_matching_intent

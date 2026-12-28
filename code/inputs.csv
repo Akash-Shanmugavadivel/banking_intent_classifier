@@ -1,0 +1,294 @@
+input,intent,agent
+13. Who will insure my Vehicle?,oos,Fallback Agent
+Are there any insurance benefits associated with VPCA'?,insurance,Financial Services Agent
+How to apply for Roshan Digital Account ?,oos,Fallback Agent
+What are the Loan Limits of Ask Fauri Business Finance?,credit_limit,Credit Agent
+What is the current Mark-up rate of NUST Imarat Finance?,interest_rate,Credit Agent
+Can I make balloon payments or premature termination of facility?,oos,Fallback Agent
+9. What is the Application processing time?,application_status,Application Agent
+Does the bank require any Equity for this scheme?,oos,Fallback Agent
+What are the processing charges for NUST Ujala Finance Application?,oos,Fallback Agent
+For which purpose NUST Imarat Finance is being offered?,oos,Fallback Agent
+What are the purposes for which NUST Sahar Finance can be availed?,oos,Fallback Agent
+What are the free benefits of NUST Asaan Digital Remittance Account ?,oos,Fallback Agent
+What is the applicant legal structure of business in order to avail NUST Sahar Finance?,oos,Fallback Agent
+What is the markup repayment frequency in Ask Fauri Business Finance?,oos,Fallback Agent
+13. Is there a limit to international Spending?,oos,Fallback Agent
+What is the minimum and maximum financing amount?,credit_limit,Credit Agent
+Are there any late payment charges?,oos,Fallback Agent
+8. In which area of the country one can avail Credit Card facility?,oos,Fallback Agent
+What is the security requirement for availing PMYB & ALS?,oos,Fallback Agent
+13. What is the repayment mode?,oos,Fallback Agent
+Does NUST Bank has specialized remittance Account as per SBP guideline?,oos,Fallback Agent
+Indicative Profit Rates,interest_rate,Credit Agent
+I would like to inquire about opening a current account for business with your Bank. Please tell me what options I have?,oos,Fallback Agent
+Are Local Credits allowed in PakWatan Remittance Account?,oos,Fallback Agent
+What is the Target  Market of NUST Asaan Digital Account ?,oos,Fallback Agent
+What is the Eligibility Criteria for business entity in Ask Fauri Business Finance?,oos,Fallback Agent
+What are the main features of these EFU Insurance Plans?,insurance,Financial Services Agent
+Does the PRI comes under the laws of State Bank or Government?,oos,Fallback Agent
+What is the Application processing time?,application_status,Application Agent
+15. Can I make balloon payments or premature termination is allowed?,oos,Fallback Agent
+What is the current Mark-up rate of Ask Fauri Business Finance?,interest_rate,Credit Agent
+What are the insurance charges?,insurance,Financial Services Agent
+What are the processing charges for NUST Rice Finance Application?,oos,Fallback Agent
+1.What are the benefits of NUST Bank Auto Finance?,oos,Fallback Agent
+What are the service/documentation/legal charges in NUST Sahar Finance?,oos,Fallback Agent
+18. Where financing is not allowed?,oos,Fallback Agent
+What are the charges applicable for NUST Hunarmand Finance?,oos,Fallback Agent
+Is there any minimum age to avail financing in NUST Rice Finance?,age_limit,Account Agent
+Is NUST Bank offering any account specifically for Women?,oos,Fallback Agent
+What other Value added features does the Little Champs Account have?,oos,Fallback Agent
+What is the maximum tenure of NUST Imarat Finance?,oos,Fallback Agent
+Is there any quota for womens?,oos,Fallback Agent
+What are the service/documentation/legal charges in NUST Ujala Finance?,oos,Fallback Agent
+What is the Premature Encashment Penalty on NUST Sahar Term Deposit ?,oos,Fallback Agent
+Is NUST Bank offering any financing specifically for women owned small and medium enterprises?,oos,Fallback Agent
+What is the repayment frequency in NUST Ujala Finance?,oos,Fallback Agent
+Is there any list of branches I can access to get information?,oos,Fallback Agent
+What is the maximum tenure in PMYB & ALS?,oos,Fallback Agent
+What is the repayment frequency in PMYB & ALS?,oos,Fallback Agent
+17.In which area of the country one can avail House Finance form NUST?,oos,Fallback Agent
+Can I purchase Bancassurnce policy from my account maintained with NUST Bank? Main,insurance,Financial Services Agent
+Does NUST Bank offer a Digital Banking Account for Freelancers ?,oos,Fallback Agent
+What are the Loan Limits of NUST Hunarmand Finance?,credit_limit,Credit Agent
+5. How much loan can I avail?,credit_limit,Credit Agent
+3. What is the Maximum age criteria for applying NUST Mortgage Finance?,age_limit,Account Agent
+What are the Loan Limits of PMYB & ALS?,credit_limit,Credit Agent
+Are there any late payment charges?,oos,Fallback Agent
+Is there any late payment charges?,oos,Fallback Agent
+Is it important to declare the purpose of the funds being sent to Pakistan?,transfer,Transaction Agent
+What are the free facilities NUST is offering on NUST Sahar Current Account ?,oos,Fallback Agent
+What conversion rates will be applied on remittance?,exchange_rate,International Banking Agent
+What are the Loan Limits of NUST Flour Mill Finance?,credit_limit,Credit Agent
+What is the maximum tenure of NUST Flour Mill Finance?,oos,Fallback Agent
+What are the insurance charges?,insurance,Financial Services Agent
+Are there any late payment charges?,oos,Fallback Agent
+What is the security requirement for availing NUST Imarat Finance?,oos,Fallback Agent
+Is there any minimum business age requirement?,oos,Fallback Agent
+In how many days the loan can be approved in Ask Fauri Business Finance?,application_status,Application Agent
+What is the Account type of NUST Freelancer Digital Account ?,oos,Fallback Agent
+Can we open this account online?,oos,Fallback Agent
+For which purposes NUST Ujala Finance is being offered?,oos,Fallback Agent
+What is the nature of financing offered under Ask Fauri Business Finance?,oos,Fallback Agent
+For which purposes PMYB & ALS is being offered?,oos,Fallback Agent
+Is NUST Bank offering any seasonal financing for rice mills?,oos,Fallback Agent
+Can I purchase Bancassurnce policy from my account maintained with NUST Bank? Main,insurance,Financial Services Agent
+7. Can I obtain financing on my owned property by mortgaging it?,oos,Fallback Agent
+What is the Account type of NUST Asaan Digital Account ?,oos,Fallback Agent
+What is the collateral requirment for Ask Fauri Business Finance?,oos,Fallback Agent
+What is the current Mark-up rate of NUST Sahar Finance?,interest_rate,Credit Agent
+What is the security requirement for availing NUST Hunarmand Finance?,oos,Fallback Agent
+14. What is the Application processing time?,application_status,Application Agent
+Professional?,oos,Fallback Agent
+6. What would be the financing tenure?,oos,Fallback Agent
+What are the free benefits of NUST Freelancer Digital Account?,oos,Fallback Agent
+2.What is the minimum age for applying NUST Mortgage Finance?,age_limit,Account Agent
+What is the Target Market for Value Plus Premium Business Account ?,oos,Fallback Agent
+What is the maximum tenure of NUST Rice Finance?,oos,Fallback Agent
+Can remittance be sent from anywhere to Pakistan?,country_support,International Banking Agent
+For which purposes NUST Rice Finance is being offered?,oos,Fallback Agent
+16. Whether bank is responsible for delay in booking or delivery of vehicle?,oos,Fallback Agent
+18. What is the Loan Application processing time?,application_status,Application Agent
+What are the main features of NUST Sahar Asaan Current Account ?,oos,Fallback Agent
+3. What is the maximum age for applying NUST Mastercard Credit Card?,age_limit,Account Agent
+Please tell me about  Free Facilities being provided on Value Plus Current Account for Premium Business  upon maintaining minimum Monthly average Balance?,oos,Fallback Agent
+12. How will I get update of my Credit Card Application?,oos,Fallback Agent
+What is the repayment frequency in NUST Imarat Finance?,oos,Fallback Agent
+Any Account turnover requirement for NUST Flour Mill Finance?,oos,Fallback Agent
+What are the processing charges for PMYB & ALS?,oos,Fallback Agent
+Is there any minimum age to avail financing in NUST Ujala Finance?,age_limit,Account Agent
+What is the Target Market?,oos,Fallback Agent
+Is there any Transaction Limitation for NUST Sahar Asaan Current Account ?,oos,Fallback Agent
+"I would like to inquire about opening of a Digital Remittance Account, Please tell me what options are available?",oos,Fallback Agent
+What is the minimum age to qualify for opening of  NUST Waqaar Account & Minimum deposit requirement ?,age_limit,Account Agent
+For which purposes NUST Hunarmand Finance is being offered?,oos,Fallback Agent
+Can the Freelance payment  be made through PRI?,oos,Fallback Agent
+What is the Target Market?,oos,Fallback Agent
+What should be the legal structure of business for availing  NUST Imarat Finance?,oos,Fallback Agent
+What is the repayment mode?,oos,Fallback Agent
+2.What is the minimum age for applying NUST Mastercard Credit Card?,age_limit,Account Agent
+9. Can I avail income tax rebate on House Financing?,oos,Fallback Agent
+What other benefits do I get from using a VPBA?,oos,Fallback Agent
+"4. Can I avail Loan Facility, if there are defaults against my previous loan(s)?",oos,Fallback Agent
+10. What are the Application Processing Charges?,application_status,Application Agent
+Does the bank require any Equity for this scheme?,oos,Fallback Agent
+Nature of loans allowed in PMYB & ALS?,oos,Fallback Agent
+What is the current Mark-up rate of NUST Hunarmand Finance?,interest_rate,Credit Agent
+Is there any age criteria to avail NUST Sahar Finance?,age_limit,Account Agent
+How can the minor operate this account?,age_limit,Account Agent
+Capacity allowed under NUST Ujala Finance?,oos,Fallback Agent
+16. Can the loan amount be used for any other purpose?,oos,Fallback Agent
+What is Home Remittance ?,receiving_money,Transaction Agent
+What are the insurance charges?,insurance,Financial Services Agent
+Can I purchase Bancassurnce policy from my account maintained with NUST Bank? Main,insurance,Financial Services Agent
+What are the main features of EFU Bancassurnace Policy?,insurance,Financial Services Agent
+Is there any business loan product offered by NUST for families of armed forces and retired officers of the armed forces?,oos,Fallback Agent
+Please tell me about profit payment and calculation?,interest_rate,Credit Agent
+2. Who can apply for NUST Auto Finance?,oos,Fallback Agent
+7. How much Equity/Down Payment is required?,oos,Fallback Agent
+17. Whether bank is responsible for any type of dispute related to Warranty/Fault in vehicle/Service issues with Dealership or vehicle Manufacturer?,oos,Fallback Agent
+What is the current Mark-up rate of PMYB & ALS?,interest_rate,Credit Agent
+What are the main features of NUST Profit & Loss Sharing (PLS) Account? Profit Payment Profit Rate,interest_rate,Credit Agent
+What are the salient features of NUST Waqaar Account ? Savings Term Deposit Profit Payment,interest_rate,Credit Agent
+What is the maximum tenure for NUST Ujala Finance?,oos,Fallback Agent
+Is there any minimum age to avail financing in NUST Flour Mill Finance?,age_limit,Account Agent
+What are the basic Features  of NUST Asaan Account? NUST Asaan Account,oos,Fallback Agent
+1.Who can apply for NUST Credit Card Facility?,oos,Fallback Agent
+What is the profit rate offered on this account and when is credited? Profit Rate,interest_rate,Credit Agent
+What are the valuation/BOQ charges?,oos,Fallback Agent
+What is the initial deposit requirement of NUST Sahar Asaan Current Account?,oos,Fallback Agent
+What are the service/documentation/legal charges in NUST Flour Mill Finance?,oos,Fallback Agent
+5. What is the minimum and maximum financing amount?,credit_limit,Credit Agent
+What is the Profit rate on NAA Savings account?,interest_rate,Credit Agent
+Any mandatory qualification/experience required?,oos,Fallback Agent
+What is the maximum tenure in NUST Hunarmand Finance?,oos,Fallback Agent
+Loan Amount that can be availed under NUST Ujala Finance?,credit_limit,Credit Agent
+Are there any tax deductions on Home Remittances?,taxes,Financial Services Agent
+What is the age criteria for applying NUST Personal Finance?,age_limit,Account Agent
+What are the insurance charges?,insurance,Financial Services Agent
+Nature of loan allowed in NUST Hunarmand Finance?,oos,Fallback Agent
+What is the current Mark-up rate of NUST Ujala Finance?,interest_rate,Credit Agent
+11. Can I club income of Co-Borrower?,oos,Fallback Agent
+What are the processing charges for NUST Imarat Finance Application?,oos,Fallback Agent
+What is the Target Market?,oos,Fallback Agent
+What is the minimum monthly income criterion?,oos,Fallback Agent
+Who should I contact in case I need to lodge a complaint regarding Home Remittance?,receiving_money,Transaction Agent
+How will I get update of my House Loan Application?,oos,Fallback Agent
+What is the repayment frequency in NUST Hunarmand Finance?,oos,Fallback Agent
+6. What is maximum period of loan?,oos,Fallback Agent
+What are initial/minimum balance requirements for PakWatan Remittance Account?,oos,Fallback Agent
+Can applicant avail clean loan in NUST Sahar Finance?,oos,Fallback Agent
+Is there any grace period allowed in any financing?,oos,Fallback Agent
+Is there any insurance coverage available?,insurance,Financial Services Agent
+What are the Loan Limits of NUST Imarat Finance?,credit_limit,Credit Agent
+What is the Account type of NUST Freelancer Digital Account ?,oos,Fallback Agent
+Is there any late payment charges?,oos,Fallback Agent
+Is there any minimum age to avail financing in PMYB & ALS and any mandatory qualification/experience required?,age_limit,Account Agent
+What are the Loan Limits of NUST Rice Finance?,credit_limit,Credit Agent
+19. How can I apply for loan?,oos,Fallback Agent
+7. What is the minimum monthly income criterion?,oos,Fallback Agent
+What are the free services available with ASDA?,oos,Fallback Agent
+15. What is the security against the loan?,oos,Fallback Agent
+What is Target Market for  Value Plus Business Account ?,oos,Fallback Agent
+What are the free services available with NUST Maximiser Savings Account? Profit Rate:,interest_rate,Credit Agent
+Are there any Credit and Debit limits in NUST Freelancer Digital Account?,oos,Fallback Agent
+Can overseas Pakistanis obtain Personal Finance facility from NUST?,oos,Fallback Agent
+What are the free benefits of NUST Freelancer Digital Account?,oos,Fallback Agent
+What are the main Features of NUST Maximiser Savings Account?,oos,Fallback Agent
+Is your bank offering Profit & Loss account ?,oos,Fallback Agent
+What is the current Mark-up rate of NUST Rice Finance?,interest_rate,Credit Agent
+What is the maximum tenure of Ask Fauri Business Finance?,oos,Fallback Agent
+14. Can I pay my loan before maturity?,oos,Fallback Agent
+What is the maximum tenure of NUST Sahar Finance?,oos,Fallback Agent
+What are the main features of Current Deposit Account?,oos,Fallback Agent
+What is the account type of NAA?,oos,Fallback Agent
+4.Can overseas Pakistanis obtain Credit Card facility from NUST?,oos,Fallback Agent
+Are there any charges/fee for NUST's Home Remittance Service?,receiving_money,Transaction Agent
+What are the free services offered on NUST Sahar Savings Account?,oos,Fallback Agent
+Please tell me about  Free Facilities being provided on Value Plus Current Account for Business upon maintaining minimum Monthly average Balance ?,oos,Fallback Agent
+What is the Account type of NUST Asaan Digital Remittance Account ?,oos,Fallback Agent
+For which purposes NUST Flour Mill Finance is being offered?,oos,Fallback Agent
+What are the service/documentation/legal charges in PMYB & ALS?,oos,Fallback Agent
+Liability Products & Services Consumer Products,oos,Fallback Agent
+How will I get update of my Personal Loan Application?,oos,Fallback Agent
+Who can apply for NUST Personal Finance?,oos,Fallback Agent
+What are the main features of NUST Life Bancassurnace Policy?,insurance,Financial Services Agent
+What are the service/documentation/legal charges in Ask Fauri Business Finance?,oos,Fallback Agent
+Who can open Pak Wattan Remittance Account?,oos,Fallback Agent
+11. What happens if I fail to fulfil your payment obligations?,oos,Fallback Agent
+Is there any business age requirement?,oos,Fallback Agent
+3. Which types of Vehicles are offered under NUST auto finance?,oos,Fallback Agent
+What is the opening and minimum balance requirement in NAA?,oos,Fallback Agent
+Does NUST Bank offer Any account for Non-Resident Pakistanis (NRPs)?,oos,Fallback Agent
+What are the service/documentation/legal charges in NUST Rice Finance?,oos,Fallback Agent
+Is NUST Bank offering any financing against liquid security?,oos,Fallback Agent
+Can I track my remittance status online?,transfer_timing,Transaction Agent
+In which currency will I receive my remittance?,exchange_rate,International Banking Agent
+Is there any condition related to bank account maintenance for availing NUST Imarat Finance?,oos,Fallback Agent
+6. What would be the financing tenure?,oos,Fallback Agent
+What are the processing charges for NUST Sahar Finance Application?,oos,Fallback Agent
+Is there any limit on the amount received though NUST Home Remittance?,receiving_money,Transaction Agent
+In which area of the country one can avail Personal Finance form NUST?,oos,Fallback Agent
+Is there any penalty charges related to Premature termination/balloon payment penalties?,oos,Fallback Agent
+who can apply for NUST Ujala Finance?,oos,Fallback Agent
+What are the main features of JLI Bancassurnace Policy?,insurance,Financial Services Agent
+How many Jubilee Life Insurance Plans available? Plan Type Premium,insurance,Financial Services Agent
+What is the nature of finance in NUST Sahar Finance?,oos,Fallback Agent
+What are the free benefits of NUST Asaan Digital Account ?,oos,Fallback Agent
+How many EFU Insurance Plans available? Plan Type Premium,insurance,Financial Services Agent
+Is there any minimum age to avail financing in NUST Imarat Finance?,age_limit,Account Agent
+What is the minimum balance requirement of NUST Special Deposit Account? NUST Special Deposit Account (ASDA),oos,Fallback Agent
+8. Can I avail more than one House loan?,oos,Fallback Agent
+Please tell me about  minimum Monthly balance required ?,oos,Fallback Agent
+What is the Eligibility Criteria for NAA?,oos,Fallback Agent
+How can I obtain a Proceed Realization Certificate (PRC)/Encashment Certificate against remittance(s) received?,receiving_money,Transaction Agent
+What are the free facilities ?,oos,Fallback Agent
+What is the account type of NUST Sahar Account?,oos,Fallback Agent
+What are the service/documentation/legal charges in NUST Imarat Finance?,oos,Fallback Agent
+What are the minimum & maximum financing tenures?,oos,Fallback Agent
+What types of Inward Home Remittance products does NUST Bank offer ?,receiving_money,Transaction Agent
+10. What is the minimum monthly income criterion?,oos,Fallback Agent
+Is NUST Bank offering any financing product related to renewable/alternate energy solutions?,oos,Fallback Agent
+"I would like to open an account with my son, do u have any product for kids? Main",oos,Fallback Agent
+Is NUST Bank offering any financing specifically for the ownership & capacity enhancement of business premises?,oos,Fallback Agent
+5. What is the minimum and maximum financing amount?,credit_limit,Credit Agent
+Are there any other benefits to opening a PakWatan Remittance Account?,oos,Fallback Agent
+What is the current Mark-up rate of NUST Flour Mill Finance?,interest_rate,Credit Agent
+8. Can I avail more than one vehicle through Auto loan facility?,oos,Fallback Agent
+Who can open a Roshan Digital Account?,oos,Fallback Agent
+What is the minimum deposit requirement to open NUST Waqaar Savings Account & NUST Waqaar Term Deposit?,oos,Fallback Agent
+"I am a foreign national, can I send money to Pakistan?",country_support,International Banking Agent
+Does the bank require any Equity for this scheme?,oos,Fallback Agent
+Does NUST Bank offer a Digital Banking Account for Freelancers ?,oos,Fallback Agent
+What is the Application processing Charges?,application_status,Application Agent
+What are the free facilities being provided with NUST Value Plus Current Account?,oos,Fallback Agent
+Is there any account NUST Bank is offering for remittance purposes ?,oos,Fallback Agent
+What is the Target Market?,oos,Fallback Agent
+What are the free services associated with PakWatan Remittance account?,oos,Fallback Agent
+4.Can overseas Pakistanis obtain House Finance facility from NUST?,oos,Fallback Agent
+Can I receive remittance in Pakistan if I do not have a bank account with any bank?,receiving_money,Transaction Agent
+What are the processing charges for NUST Flour Mill Finance Application?,oos,Fallback Agent
+Is your bank offeringany Current Deposit account ?,oos,Fallback Agent
+Does the bank require any Equity for this scheme?,oos,Fallback Agent
+Any Account turnover requirement for NUST Rice Finance?,oos,Fallback Agent
+12. What will be the monthly insurance charges on the vehicle valuing Rs.3 million?,insurance,Financial Services Agent
+What is the opening and minimum balance requirement for VPCA?,oos,Fallback Agent
+What are the main features of the Roshan Digital Account?,oos,Fallback Agent
+12. What are the processing charges for NUST Mortgage FInance?,oos,Fallback Agent
+What are the free services offered on NUST Sahar Asaan Current Account ?,oos,Fallback Agent
+What is the principal repayment frequency in Ask Fauri Business Finance?,oos,Fallback Agent
+How many NUST Life  Insurance Plans available? Plan Type Premium,insurance,Financial Services Agent
+11. Is insurance of vehicle is mandatory?,insurance,Financial Services Agent
+Is NUST Bank offering any seasonal financing?,oos,Fallback Agent
+What is the target market for Current Deposit Account?,oos,Fallback Agent
+What is the NUST Bank Web Portal Link for RDA?,oos,Fallback Agent
+Are there any Credit and Debit limits in NUST Freelancer Digital Account?,oos,Fallback Agent
+IsNUST Bankoffering any account which provides lucrative profits on my savings?,oos,Fallback Agent
+Are there any transaction limits in NUST Asaan Digital Remittance Account ?,oos,Fallback Agent
+What happens if I fail to fulfil your payment obligations?,oos,Fallback Agent
+What are the free services offered with Current Deposit Account?,oos,Fallback Agent
+Isthere any account which provides lucrative profits on my long term savings? Main,oos,Fallback Agent
+What is the Target Market?,oos,Fallback Agent
+What are the main features of NUST Sahar Term Deposit ?,oos,Fallback Agent
+10. Are there any hidden charges?,oos,Fallback Agent
+What identity documents are required to open NUST Waqaar Account?,verify_my_identity,Verification Agent
+Who is eligible for this account?,oos,Fallback Agent
+What is the account type of Little Champs Account is it saving or current ?,oos,Fallback Agent
+Is there any minimum age to avail financing in NUST Hunarmand Finance?,age_limit,Account Agent
+Does your bank offer any account for senior citizens?,oos,Fallback Agent
+Is NUST Bank offering a simple Digital Banking Account  ?,oos,Fallback Agent
+What are NUST's Banking hours to avail home remittance services from NUST Branches?,receiving_money,Transaction Agent
+What are the Loan Limits of NUST Sahar Finance?,credit_limit,Credit Agent
+Please tell me about  the Minimum Monthly balance required for this account?,oos,Fallback Agent
+What is the profit payment system for NUST Sahar Savings Account ?,interest_rate,Credit Agent
+Is there a Monthly Transaction Limit (Debit  and Credit Limit) in NUST Asaan Digital Account ?,oos,Fallback Agent
+I would like to inquire about opening a current account for business purpose with your Bank. Please tell me what options I have?,oos,Fallback Agent
+Is there any minimum balance requirement of Roshan Digital Account?,oos,Fallback Agent
+I would like to inquire about opening a current account for Individuals with your Bank. Please tell me what options I have ?,oos,Fallback Agent
+Is NUST Bank Participating in PMYB & ALS?,oos,Fallback Agent
+Is there any Premature Encashment Penalty in NUST Maximiser Term Deposit?,oos,Fallback Agent
+14.Is Property insurance coverage mandatory?,insurance,Financial Services Agent
+1.What types of Housing Finance products does NUST offer?,oos,Fallback Agent
+Is there any Insurance Coverage for this account?,insurance,Financial Services Agent
+What are the processing charges for Ask Fauri Finance Application?,oos,Fallback Agent

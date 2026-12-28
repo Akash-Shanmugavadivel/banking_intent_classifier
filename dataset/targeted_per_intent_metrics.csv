@@ -1,0 +1,12 @@
+,precision,recall,f1-score,support
+card_arrival,1.0,1.0,1.0,12.0
+declined_card_payment,1.0,1.0,1.0,12.0
+pending_transfer,1.0,1.0,1.0,12.0
+replacement_card_duration,1.0,1.0,1.0,12.0
+reverted_card_payment?,1.0,1.0,1.0,12.0
+top_up_failed,1.0,1.0,1.0,12.0
+top_up_reverted,1.0,1.0,1.0,12.0
+transfer_not_received_by_recipient,1.0,1.0,1.0,12.0
+unable_to_verify_identity,1.0,1.0,1.0,12.0
+verify_my_identity,1.0,1.0,1.0,12.0
+why_verify_identity,1.0,1.0,1.0,12.0
